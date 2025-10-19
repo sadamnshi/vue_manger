@@ -42,9 +42,6 @@
       </el-menu>
 
 
-
-
-
     </el-aside>
 
     <el-container>
@@ -65,7 +62,6 @@
               <el-dropdown-item>退出</el-dropdown-item>
             </el-dropdown-menu>
           </el-dropdown>
-
 
 
         </div>
@@ -102,35 +98,41 @@ export default {
   height: 60px;
 }
 
+
 .header-avatar {
   display: flex;
   align-items: center;
   gap: 10px;
 }
-/* 修复拼写错误：el-dropdown-link */
+
+
 .el-dropdown-link {
   display: flex;
   align-items: center;
   cursor: pointer;
 }
+
+
 .el-aside {
   background-color: #D3DCE6;
   color: #333;
-  text-align: left;
+  text-align: center;
   line-height: 200px;
 }
-/* 修复为类选择器 .el-main */
+
 .el-main {
   color: #333;
   text-align: center;
   line-height: 160px;
   padding: 0;
 }
+
+
 .el-menu-vertical-demo {
   height: 100%;
 }
-  a{
-    text-decoration: none;
-  }
 
+a {
+  text-decoration: none;
+}
 </style>
